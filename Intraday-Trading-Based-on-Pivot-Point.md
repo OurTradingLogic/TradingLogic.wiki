@@ -4,6 +4,14 @@ Case 1: If price moves side way within R2 and R3, then No Action.
 
 Case 2: If price moves side way within CPR, then No Action.
 
-Case 3: If price moves from CPR to R1 and then R2.
+Case 3: If price moves from CPR to cross R1 and then R2.
+Action: Buy at R1, Sell at R2, Stoploss at CPR + R1/2.
+Enum: T1
 
+Case 4: If price touch S1 2 times and UP trend, then move to R1.
+Action: Buy at S1, Sell at R1, Stoploss at S1.
+Enum: T2
+
+Case 5: If price moves from R1 to cross R2 and then R3.
+Action: Buy at R2, Sell at R3 (Take risk if UPTrend), Stoploss at middle of R1 and R2.
 
