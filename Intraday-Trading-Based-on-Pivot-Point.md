@@ -11,6 +11,8 @@ Enum: T1
 Case 4: If price touch S1 2 times and UP trend, then move to R1.
 Action: Buy at S1, Sell at R1, Stoploss at S1.
 Enum: T2
+![image](https://user-images.githubusercontent.com/85826724/197320791-7b1ab61a-00c2-4a23-8fbd-bde19d31094c.png)
+
 
 Case 5: If price moves from R1 to cross R2 and then R3.
 Action: Buy at R2, Sell at R3 (Take risk if UPTrend), Stoploss at middle of R1 and R2.
