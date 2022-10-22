@@ -31,5 +31,7 @@ UpComing Change: Need to find downward trend and breakout.
 
 To Do:
 22nd Sep 2022
+
+
 ![image](https://user-images.githubusercontent.com/85826724/197366491-9853a77d-6774-47bb-841a-2058a1afad33.png)
 
