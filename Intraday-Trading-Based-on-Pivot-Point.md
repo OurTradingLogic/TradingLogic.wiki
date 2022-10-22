@@ -1,5 +1,7 @@
 Welcome to the TradingLogic wiki!
 
+Test Data: TataMotors - Sep 19th 2022 to ...
+
 Case 1: If price moves side way within R2 and R3, then No Action.
 
 Case 2: If price moves side way within CPR, then No Action.
