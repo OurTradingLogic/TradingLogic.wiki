@@ -42,6 +42,11 @@ To Do:
 
 ![image](https://user-images.githubusercontent.com/85826724/197367141-07bcc673-6839-49dc-a037-ab83c74774aa.png)
 
+12th
+
+![image](https://user-images.githubusercontent.com/85826724/197371734-2de116ba-5d5e-42f1-8381-dfff0017f63e.png)
+
+
 
 30th: Stop loss at market end time. Automatically hitting
 
