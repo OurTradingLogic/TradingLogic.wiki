@@ -24,7 +24,7 @@ Action: Buy at R2, Sell at R3 (Take risk if UPTrend), Stoploss at middle of R1 a
 **Sell and Buy:**
 
 Case 6: If price is in CPR and it is breakout first support twice, and go downward.
-Action: Sell at below first support point and Buy at S1 at second S1 breakout. 
+Action: Sell at below first support point and Buy at (S1 with two S1 breakout) or doji. 
 UpComing Change: Need to find downward trend and breakout.
 
 ![image](https://user-images.githubusercontent.com/85826724/197333549-3eaa38b0-e585-482f-82c6-c5f873cbb503.png)
