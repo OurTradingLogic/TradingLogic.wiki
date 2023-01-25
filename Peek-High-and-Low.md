@@ -15,3 +15,9 @@ Additional methods:
 > lastRsesitencePrice()
 > lastSupportPrice()
 
+***
+
+**Logic for Export Buy/Sell signal based on Support and Resistance with Peek High/Low**
+ 
+Buy Signal: If latest SRLevel is Support, then check latest price is greater than support high price. 
+Sell Signal: If latest SRLevel is Resistance, then check latest price is lesser than resistance low price. 
