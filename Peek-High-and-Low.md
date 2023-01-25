@@ -17,7 +17,7 @@ Additional methods:
 
 ***
 
-**Logic for Export Buy/Sell signal based on Support and Resistance with Peek High/Low**
+**Logic for Export Buy/Sell signal based on Support and Resistance with Peek High/Low:**
  
 Buy Signal: If latest SRLevel is Support, then check latest price is greater than support high price. 
 
