@@ -14,7 +14,8 @@ Step 2.1: Open Project Setting. There copy **Project Number**
 ![image](https://user-images.githubusercontent.com/85826724/217975966-259cf1e0-b395-4487-8d95-43984a19a391.png)
 
 
-Step 2.2: Open API library:
+Step 2.2: Open API library. There search for Apps Script API and Enable the API for this project.
 
 ![image](https://user-images.githubusercontent.com/85826724/217976806-b676d5e4-fc10-4e8b-a47b-304ad221afa2.png)
+
 
