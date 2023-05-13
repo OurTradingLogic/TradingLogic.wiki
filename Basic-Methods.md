@@ -3,7 +3,7 @@
 2. Down
 3. Sideways
 
-Method of Trend Identification:
+Method for Trend Identification:
 `getMarketTrendLine` in PeekHighLow.py
 
 ***
