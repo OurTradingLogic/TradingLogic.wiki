@@ -6,7 +6,8 @@
 Method of Trend Identification:
 `getMarketTrendLine` in PeekHighLow.py
 
-`from datetime import datetime, timedelta
+`
+from datetime import datetime, timedelta
 import Helper.StockList as slist
 import Enum.CommonEnum as enum
 import Utility.YahooAPI as yapi
@@ -29,4 +30,5 @@ if len(stockList) > 0:
         indicator.loadBasic(df)
         peekHL = peekHighLow.PeekHighLow(df)
         latestprice = df['close'][len(df)-1]
-        marketTrend = peekHL.getMarketTrendLine(2)`
+        marketTrend = peekHL.getMarketTrendLine(2)
+`
