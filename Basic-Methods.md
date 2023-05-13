@@ -8,7 +8,7 @@ Method of Trend Identification:
 
 ***
 
-`
+```
 from datetime import datetime, timedelta
 import Helper.StockList as slist
 import Enum.CommonEnum as enum
@@ -33,6 +33,6 @@ if len(stockList) > 0:
         peekHL = peekHighLow.PeekHighLow(df)
         latestprice = df['close'][len(df)-1]
         marketTrend = peekHL.getMarketTrendLine(2)
-`
+```
 
 ***
