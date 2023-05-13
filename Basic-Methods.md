@@ -32,7 +32,8 @@ if len(stockList) > 0:
         indicator.loadBasic(df)
         peekHL = peekHighLow.PeekHighLow(df)
         latestprice = df['close'][len(df)-1]
-        marketTrend = peekHL.getMarketTrendLine(2)
+        checkContinueTrendCnt = 2
+        marketTrend = peekHL.getMarketTrendLine(checkContinueTrendCnt)
 ```
 
 ***
