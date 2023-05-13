@@ -35,5 +35,10 @@ if len(stockList) > 0:
         checkContinueTrendCnt = 2
         marketTrend = peekHL.getMarketTrendLine(checkContinueTrendCnt)
 ```
+![image](https://github.com/OurTradingLogic/TradingLogic/assets/85826724/b14e4123-7767-479c-a944-4bf26b6234f7)
+
+
+![image](https://github.com/OurTradingLogic/TradingLogic/assets/85826724/9d4fa432-2565-48b8-b8f7-8c365ee361a1)
+
 
 ***
