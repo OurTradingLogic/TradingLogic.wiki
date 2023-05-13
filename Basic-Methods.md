@@ -6,6 +6,8 @@
 Method of Trend Identification:
 `getMarketTrendLine` in PeekHighLow.py
 
+***
+
 `
 from datetime import datetime, timedelta
 import Helper.StockList as slist
@@ -32,3 +34,5 @@ if len(stockList) > 0:
         latestprice = df['close'][len(df)-1]
         marketTrend = peekHL.getMarketTrendLine(2)
 `
+
+***
