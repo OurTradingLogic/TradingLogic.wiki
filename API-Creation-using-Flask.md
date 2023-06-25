@@ -14,3 +14,14 @@ def home():
 if __name__ == "__main__":
     app.run(debug=True)`
 
+Change default port by below config:
+
+{
+  "Kestrel": {
+    "Endpoints": {
+      "Https": {
+        "Url": "https://localhost:9999"
+      }
+    }
+  },
+  "Logging": {
